@@ -47,7 +47,7 @@ hydra = ["hydra-core==1.3.8", "omegaconf==2.3.1", "rootutils>=1.0.7,<2"]
 # MATLAB and HDF5 reading in `load_arrays()`, and MATLAB sidecars of prediction artifacts.
 io = ["h5py>=3.16,<4", "mat73>=0.65,<1", "scipy>=1.17,<2"]
 tensorboard = ["tensorboard>=2.20,<3"]
-wandb = ["wandb>=0.31,<0.32"]
+wandb = ["wandb>=0.32,<0.33"]
 # Every optional feature. Combine it with at most one accelerator extra, such as `phijax[all,cuda13]`.
 all = ["phijax[hydra,io,tensorboard,wandb]"]
 
